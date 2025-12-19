@@ -1,0 +1,181 @@
+/* GENERAL */
+body{
+    font-family: 'Lato', sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: bold;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    padding: 65px 0 80px 0;
+}
+
+section .heading {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+section .heading h2{
+    text-transform: uppercase;
+}
+
+
+.divider{
+    width: 100px;
+    height: 2px;
+    background-color: black;
+    margin: 0 auto 20px;
+}
+
+.dividerWhite{
+    width: 100px;
+    height: 2px;
+    background-color: white;
+    margin: 0 auto 20px;
+}
+
+/* NAV */
+
+.navbar{
+    background-color: black;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-bottom: 1px solid white;
+}
+
+.navbar-nav{
+    margin: 0 auto;
+    text-align: center;
+}
+
+.nav-link{
+    margin: 0px 6px ;
+}
+
+.nav-link.active,
+.nav-link:hover{
+    background-color: white;
+    color: black !important;
+}
+
+/* ABOUT */
+
+#about{
+    background-color: #E5E5E5
+;
+}
+
+.profile-picture{
+    text-align: center;
+    margin: 0px auto 30px;
+}
+
+#about .heading h1 {
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.button1{
+    margin-top: 20px;
+}
+
+/* SKILLS */
+
+#skills{
+    margin: 80px 0px;
+}
+
+#skills .progress{
+    height: 45px;
+    margin: 30px 20px;
+}
+
+#skills .progress:last-child{
+    margin-bottom: 0px;
+}
+
+#skills .progress-bar h5{
+    text-shadow: 1px 1px 1px wheat;
+    margin-bottom: 3px;
+}
+
+/* EXPERIENCE */
+
+.experience{
+    background-color: #E5E5E5;
+}
+
+/* EDUCATION */
+
+.education-block{
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    margin-bottom: 20px ;
+}
+
+.education-block h5{
+    color: black;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.education-block i{
+    font-size: 35px;
+}
+
+.education-block h3{
+    margin: 15px 0px;
+}
+
+.education-block h4{
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+/* PORTFOLIO */
+
+#portfolio{
+    background-color: #E5E5E5;
+}
+
+#portfolio video{
+    width: 100%;
+    height: 100%;
+}
+
+#portfolio .col-md-4{
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: black;
+    padding: 40px 0px;
+    color: white;
+    font-weight: normal;
+}
+
+footer i{
+    color: white;
+    font-size: 25px;
+    line-height: 35px;
+}
+
+footer i:hover{
+    color: white;
+    font-size: 27px;
+}
