@@ -4,6 +4,6 @@ document.querySelectorAll('.preview').forEach(video => {
     });
     video.addEventListener('mouseleave', () => {
         video.pause();
-        video.currentTime = 0; // facultatif : remet la vidéo au début
+        video.currentTime = 0; // remet la vidéo au début
     });
 })
